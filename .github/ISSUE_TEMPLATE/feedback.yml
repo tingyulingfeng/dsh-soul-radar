@@ -1,0 +1,21 @@
+name: 用后感 / 建议
+description: 觉得哪里有道理、哪里别扭、想要什么
+title: "[建议] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不喜欢开 issue 也可以发邮件：497439597@qq.com。
+        说人话就行。
+  - type: textarea
+    id: what
+    attributes:
+      label: 想说什么
+    validations:
+      required: true
+  - type: input
+    id: article
+    attributes:
+      label: 如果有具体文章（可留空）
+      description: 只写类型就行（短篇 / 网文 / 散文 / 剧本…），**不要把别人的文章正文贴进来**
