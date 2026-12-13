@@ -1,0 +1,4279 @@
+{
+  "depth": {
+    "depth": "full",
+    "recommendation": "full",
+    "why": "按容量与性价比选 full（建议 full）；结构收益 高（单元故事 1、线 6、卡 12）；建造成本 低（13 段 / 2601 字）；全量：L1~L10 + L5~L8 核验",
+    "costBenefit": {
+      "benefit": "高",
+      "cost": "低",
+      "why": "结构收益 高（单元故事 1、线 6、卡 12）；建造成本 低（13 段 / 2601 字）"
+    },
+    "capacity": {
+      "status": "定",
+      "maxTokens": 200000,
+      "maxParas": null,
+      "textTokens": 2613,
+      "paras": 13,
+      "required": {
+        "light": 3807,
+        "standard": 4527,
+        "full": 5487
+      },
+      "fits": {
+        "light": true,
+        "standard": true,
+        "full": true
+      },
+      "estimated": [
+        "unitPlots",
+        "unitStories",
+        "nodes"
+      ]
+    },
+    "canReadInOnePass": true,
+    "skipped": [],
+    "failures": []
+  },
+  "l1": {
+    "paraCount": 13,
+    "chapters": [
+      {
+        "id": "ch1",
+        "from": 1,
+        "to": 4,
+        "summary": "咸亨酒店里的孔乙己",
+        "startsUnit": true,
+        "endsUnit": false,
+        "flashback": false
+      },
+      {
+        "id": "ch2",
+        "from": 5,
+        "to": 9,
+        "summary": "偷书与被打断腿",
+        "startsUnit": false,
+        "endsUnit": true,
+        "flashback": false
+      },
+      {
+        "id": "ch3",
+        "from": 10,
+        "to": 13,
+        "summary": "最后一次来与大约死了",
+        "startsUnit": false,
+        "endsUnit": true,
+        "flashback": false
+      }
+    ],
+    "chapterStatus": "定",
+    "chapterSource": "标注",
+    "chapterNotes": [],
+    "groups": [
+      {
+        "id": "段落群1",
+        "from": 1,
+        "to": 7,
+        "paras": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "primaryImage": "i1",
+        "imageIds": [
+          "i1"
+        ],
+        "imageNames": [
+          "笑"
+        ],
+        "chapterIds": [
+          "ch1",
+          "ch2"
+        ],
+        "crossChapter": true
+      },
+      {
+        "id": "段落群2",
+        "from": 8,
+        "to": 13,
+        "paras": [
+          8,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "primaryImage": "i2",
+        "imageIds": [
+          "i2"
+        ],
+        "imageNames": [
+          "长衫/破夹袄"
+        ],
+        "chapterIds": [
+          "ch2",
+          "ch3"
+        ],
+        "crossChapter": true
+      }
+    ],
+    "groupStatus": "定",
+    "groupSource": "意象卡",
+    "groupValues": [
+      {
+        "id": "段落群1",
+        "v": 0.75,
+        "n": 8,
+        "fns": [
+          "交代",
+          "铺垫",
+          "蓄势"
+        ]
+      },
+      {
+        "id": "段落群2",
+        "v": -0.42857142857142855,
+        "n": 7,
+        "fns": [
+          "释放",
+          "转折",
+          "回收",
+          "留白"
+        ]
+      }
+    ],
+    "strayParas": [],
+    "unitPlotCores": [
+      {
+        "fromGroup": 0,
+        "toGroup": 1,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "from": 1,
+        "to": 13,
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        },
+        "source": "工具自推",
+        "basis": "事件卡",
+        "confidence": "高",
+        "id": "pc1",
+        "level": "unitPlotCore"
+      },
+      {
+        "fromGroup": 0,
+        "toGroup": 1,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "from": 1,
+        "to": 13,
+        "process": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        },
+        "source": "工具自推",
+        "basis": "事件卡",
+        "confidence": "高",
+        "id": "pc2",
+        "level": "unitPlotCore"
+      }
+    ],
+    "unitPlots": [
+      {
+        "id": "u1",
+        "coreId": "pc1",
+        "from": 1,
+        "to": 13,
+        "fromGroup": 0,
+        "toGroup": 1,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "radiusGroups": 3,
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        },
+        "processText": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+      },
+      {
+        "id": "u2",
+        "coreId": "pc2",
+        "from": 1,
+        "to": 13,
+        "fromGroup": 0,
+        "toGroup": 1,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "radiusGroups": 3,
+        "process": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        },
+        "processText": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+      }
+    ],
+    "unitStoryCores": [
+      {
+        "id": "sc1",
+        "level": "unitStoryCore",
+        "from": 1,
+        "to": 13,
+        "unitPlots": [
+          "u1",
+          "u2"
+        ],
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 0,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）"
+        },
+        "source": "工具自推（聚合）",
+        "confidence": "中"
+      }
+    ],
+    "unitStories": [
+      {
+        "id": "us1",
+        "coreId": "sc1",
+        "from": 1,
+        "to": 13,
+        "unitPlots": [
+          "u1",
+          "u2"
+        ],
+        "processText": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）"
+      }
+    ],
+    "wholeCore": {
+      "id": "wc1",
+      "level": "wholeCore",
+      "from": 1,
+      "to": 13,
+      "process": {
+        "before": "拿「没进学」取笑",
+        "after": "偷到丁举人家，被打折腿",
+        "direction": -1,
+        "amplitude": 0,
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ],
+        "text": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）（全文聚合）"
+      },
+      "source": "工具自推（聚合）",
+      "confidence": "中"
+    },
+    "whole": {
+      "id": "whole",
+      "from": 1,
+      "to": 13,
+      "coreId": "wc1",
+      "status": "定"
+    },
+    "coreStatus": "定",
+    "unitPlotStatus": "定",
+    "unitStoryStatus": "定",
+    "wholeStatus": "定",
+    "statuses": {
+      "chapterStatus": "定",
+      "groupStatus": "定",
+      "coreStatus": "定",
+      "unitPlotStatus": "定",
+      "unitStoryStatus": "定",
+      "wholeStatus": "定"
+    },
+    "status": "定",
+    "failures": []
+  },
+  "l2": {
+    "coreProcesses": [
+      {
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        },
+        "source": "L1 核心树",
+        "derivedFrom": [
+          "L1 pc1.process"
+        ]
+      },
+      {
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "process": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        },
+        "source": "L1 核心树",
+        "derivedFrom": [
+          "L1 pc2.process"
+        ]
+      }
+    ],
+    "fluctuationLines": [
+      {
+        "id": "fl-pc1",
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "source": "L1 核心过程 + L1 群级 token（不重扫段落）",
+        "derivedFrom": [
+          "L1 pc1.process",
+          "L1 groupValues"
+        ],
+        "sampling": "group（段落群均值）",
+        "points": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855
+          }
+        ],
+        "pointsDense": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75,
+            "interpolated": false
+          },
+          {
+            "groupId": null,
+            "para": 5,
+            "v": 0.5816326530612245,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 6,
+            "v": 0.413265306122449,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 7,
+            "v": 0.24489795918367352,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 8,
+            "v": 0.07653061224489799,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 9,
+            "v": -0.09183673469387754,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 10,
+            "v": -0.26020408163265296,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855,
+            "interpolated": false
+          }
+        ],
+        "anchors": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        },
+        "processText": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+      },
+      {
+        "id": "fl-pc2",
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "source": "L1 核心过程 + L1 群级 token（不重扫段落）",
+        "derivedFrom": [
+          "L1 pc2.process",
+          "L1 groupValues"
+        ],
+        "sampling": "group（段落群均值）",
+        "points": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855
+          }
+        ],
+        "pointsDense": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75,
+            "interpolated": false
+          },
+          {
+            "groupId": null,
+            "para": 5,
+            "v": 0.5816326530612245,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 6,
+            "v": 0.413265306122449,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 7,
+            "v": 0.24489795918367352,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 8,
+            "v": 0.07653061224489799,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 9,
+            "v": -0.09183673469387754,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": null,
+            "para": 10,
+            "v": -0.26020408163265296,
+            "interpolated": true,
+            "fromGroup": "段落群1",
+            "toGroup": "段落群2"
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855,
+            "interpolated": false
+          }
+        ],
+        "anchors": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        },
+        "processText": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "n1",
+        "groupId": "段落群1",
+        "para": 4,
+        "kind": "起点",
+        "v": 0.75,
+        "delta": 0,
+        "weight": 1.375,
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u1",
+          "core": "pc1"
+        },
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc1",
+          "unitPlotId": "u1",
+          "label": "单元剧情 u1 / 核心 pc1 的起点"
+        }
+      },
+      {
+        "id": "n2",
+        "groupId": "段落群2",
+        "para": 11,
+        "kind": "终点",
+        "v": -0.42857142857142855,
+        "delta": -1.1785714285714286,
+        "weight": 1.607142857142857,
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u1",
+          "core": "pc1"
+        },
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc1",
+          "unitPlotId": "u1",
+          "label": "单元剧情 u1 / 核心 pc1 的终点"
+        }
+      },
+      {
+        "id": "n3",
+        "groupId": "段落群1",
+        "para": 4,
+        "kind": "起点",
+        "v": 0.75,
+        "delta": 0,
+        "weight": 1.375,
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u2",
+          "core": "pc2"
+        },
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc2",
+          "unitPlotId": "u2",
+          "label": "单元剧情 u2 / 核心 pc2 的起点"
+        }
+      },
+      {
+        "id": "n4",
+        "groupId": "段落群2",
+        "para": 11,
+        "kind": "终点",
+        "v": -0.42857142857142855,
+        "delta": -1.1785714285714286,
+        "weight": 1.607142857142857,
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u2",
+          "core": "pc2"
+        },
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc2",
+          "unitPlotId": "u2",
+          "label": "单元剧情 u2 / 核心 pc2 的终点"
+        }
+      }
+    ],
+    "nodeRadiations": [
+      {
+        "nodeId": "n1",
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "fromGroup": "段落群1",
+        "toGroup": "段落群2",
+        "fromPara": 1,
+        "toPara": 13,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 1
+      },
+      {
+        "nodeId": "n2",
+        "coreId": "pc1",
+        "unitPlotId": "u1",
+        "fromGroup": "段落群1",
+        "toGroup": "段落群2",
+        "fromPara": 1,
+        "toPara": 13,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 2
+      },
+      {
+        "nodeId": "n3",
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "fromGroup": "段落群1",
+        "toGroup": "段落群2",
+        "fromPara": 1,
+        "toPara": 13,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 1
+      },
+      {
+        "nodeId": "n4",
+        "coreId": "pc2",
+        "unitPlotId": "u2",
+        "fromGroup": "段落群1",
+        "toGroup": "段落群2",
+        "fromPara": 1,
+        "toPara": 13,
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 2
+      }
+    ],
+    "extract": {
+      "curve": {
+        "status": "定",
+        "source": "L2 局部线拼接（从 L1 核心过程 + 群值；不重扫段落）",
+        "derivedFrom": [
+          "fl-pc1",
+          "fl-pc2"
+        ],
+        "points": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75,
+            "coreId": "pc1",
+            "unitPlotId": "u1"
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855,
+            "coreId": "pc1",
+            "unitPlotId": "u1"
+          },
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75,
+            "coreId": "pc2",
+            "unitPlotId": "u2"
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855,
+            "coreId": "pc2",
+            "unitPlotId": "u2"
+          }
+        ],
+        "seams": []
+      }
+    },
+    "statuses": {
+      "curveStatus": "定",
+      "nodesStatus": "定",
+      "radiationStatus": "定"
+    },
+    "status": "定",
+    "failures": []
+  },
+  "checks": [
+    {
+      "id": "chk-L8-us1",
+      "layer": "L8",
+      "title": "单元故事核验（含全文闭合）",
+      "subject": {
+        "kind": "unitStory",
+        "id": "us1",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitStory": "us1",
+          "core": "wc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）（全文聚合）",
+        "source": "L1 wc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "wc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+        "source": "L1 unitStory us1",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitStory": "us1"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "中",
+        "why": "核心是推定的，或只覆盖一部分"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L7-u1",
+      "layer": "L7",
+      "title": "单元剧情核验",
+      "subject": {
+        "kind": "unitPlot",
+        "id": "u1",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+        "source": "L1 sc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "sc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+        "source": "L1 unitPlot u1",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitPlot": "u1"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "中",
+        "why": "核心是推定的，或只覆盖一部分"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L7-u2",
+      "layer": "L7",
+      "title": "单元剧情核验",
+      "subject": {
+        "kind": "unitPlot",
+        "id": "u2",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitPlot": "u2",
+          "core": "pc2"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+        "source": "L1 sc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "sc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+        "source": "L1 unitPlot u2",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "unitPlot": "u2"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "中",
+        "why": "核心是推定的，或只覆盖一部分"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L6-段落群1",
+      "layer": "L6",
+      "title": "段落群核验",
+      "subject": {
+        "kind": "group",
+        "id": "段落群1",
+        "anchor": {
+          "paras": [
+            1,
+            7
+          ],
+          "group": "段落群1",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+        "source": "L1 pc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 11,
+            "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "段落群 段落群1：段 1–7，意象 笑，功能 —",
+        "source": "L1 group 段落群1",
+        "anchor": {
+          "paras": [
+            1,
+            7
+          ],
+          "group": "段落群1"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L6-段落群2",
+      "layer": "L6",
+      "title": "段落群核验",
+      "subject": {
+        "kind": "group",
+        "id": "段落群2",
+        "anchor": {
+          "paras": [
+            8,
+            13
+          ],
+          "group": "段落群2",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+        "source": "L1 pc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 11,
+            "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "段落群 段落群2：段 8–13，意象 长衫/破夹袄，功能 —",
+        "source": "L1 group 段落群2",
+        "anchor": {
+          "paras": [
+            8,
+            13
+          ],
+          "group": "段落群2"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L5-n1",
+      "layer": "L5",
+      "title": "节点核验",
+      "subject": {
+        "kind": "node",
+        "id": "n1",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+        "source": "L1 pc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 11,
+            "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "起点：段 4，群 段落群1，v=0.75",
+        "source": "L2 n1",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u1",
+          "core": "pc1"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L5-n2",
+      "layer": "L5",
+      "title": "节点核验",
+      "subject": {
+        "kind": "node",
+        "id": "n2",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      "upper": {
+        "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+        "source": "L1 pc1.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc1"
+        },
+        "evidence": [
+          {
+            "para": 6,
+            "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+          },
+          {
+            "para": 11,
+            "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "终点：段 11，群 段落群2，v=-0.42857142857142855",
+        "source": "L2 n2",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u1",
+          "core": "pc1"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L5-n3",
+      "layer": "L5",
+      "title": "节点核验",
+      "subject": {
+        "kind": "node",
+        "id": "n3",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u2",
+          "core": "pc2"
+        }
+      },
+      "upper": {
+        "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+        "source": "L1 pc2.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc2"
+        },
+        "evidence": [
+          {
+            "para": 5,
+            "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "起点：段 4，群 段落群1，v=0.75",
+        "source": "L2 n3",
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u2",
+          "core": "pc2"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    },
+    {
+      "id": "chk-L5-n4",
+      "layer": "L5",
+      "title": "节点核验",
+      "subject": {
+        "kind": "node",
+        "id": "n4",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u2",
+          "core": "pc2"
+        }
+      },
+      "upper": {
+        "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+        "source": "L1 pc2.process",
+        "anchor": {
+          "paras": [
+            1,
+            13
+          ],
+          "core": "pc2"
+        },
+        "evidence": [
+          {
+            "para": 5,
+            "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+          },
+          {
+            "para": 10,
+            "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+          }
+        ]
+      },
+      "lower": {
+        "claim": "终点：段 11，群 段落群2，v=-0.42857142857142855",
+        "source": "L2 n4",
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u2",
+          "core": "pc2"
+        },
+        "evidence": []
+      },
+      "diff": null,
+      "verdict": "一致",
+      "confidence": {
+        "level": "高",
+        "why": "核心有事件卡/直接证据"
+      },
+      "gate": {
+        "blockedBy": null
+      }
+    }
+  ],
+  "verification": {
+    "order": [
+      "L8",
+      "L7",
+      "L6",
+      "L5"
+    ],
+    "executed": [
+      "L8",
+      "L7",
+      "L6",
+      "L5"
+    ],
+    "statuses": {
+      "L8": "定",
+      "L7": "定",
+      "L6": "定",
+      "L5": "定"
+    },
+    "gates": {
+      "L8": {
+        "blockedBy": null
+      },
+      "L7": {
+        "blockedBy": null
+      },
+      "L6": {
+        "blockedBy": null
+      },
+      "L5": {
+        "blockedBy": null
+      }
+    },
+    "rollup": {
+      "coreStatus": "定",
+      "unitPlotStatus": "定",
+      "unitStoryStatus": "定",
+      "wholeStatus": "定",
+      "groupSource": "意象卡",
+      "l1": {
+        "coreStatus": "定",
+        "unitPlotStatus": "定",
+        "unitStoryStatus": "定",
+        "wholeStatus": "定",
+        "groupSource": "意象卡",
+        "hasWholeCore": true,
+        "unitStoryCores": 1,
+        "unitPlots": 2,
+        "unitStories": 1
+      },
+      "layers": {
+        "L8": "定",
+        "L7": "定",
+        "L6": "定",
+        "L5": "定"
+      }
+    },
+    "checks": [
+      {
+        "id": "chk-L8-us1",
+        "layer": "L8",
+        "title": "单元故事核验（含全文闭合）",
+        "subject": {
+          "kind": "unitStory",
+          "id": "us1",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitStory": "us1",
+            "core": "wc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）（全文聚合）",
+          "source": "L1 wc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "wc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+          "source": "L1 unitStory us1",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitStory": "us1"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "中",
+          "why": "核心是推定的，或只覆盖一部分"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L7-u1",
+        "layer": "L7",
+        "title": "单元剧情核验",
+        "subject": {
+          "kind": "unitPlot",
+          "id": "u1",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitPlot": "u1",
+            "core": "pc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+          "source": "L1 sc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "sc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+          "source": "L1 unitPlot u1",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitPlot": "u1"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "中",
+          "why": "核心是推定的，或只覆盖一部分"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L7-u2",
+        "layer": "L7",
+        "title": "单元剧情核验",
+        "subject": {
+          "kind": "unitPlot",
+          "id": "u2",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitPlot": "u2",
+            "core": "pc2"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）",
+          "source": "L1 sc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "sc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+          "source": "L1 unitPlot u2",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "unitPlot": "u2"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "中",
+          "why": "核心是推定的，或只覆盖一部分"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L6-段落群1",
+        "layer": "L6",
+        "title": "段落群核验",
+        "subject": {
+          "kind": "group",
+          "id": "段落群1",
+          "anchor": {
+            "paras": [
+              1,
+              7
+            ],
+            "group": "段落群1",
+            "unitPlot": "u1",
+            "core": "pc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+          "source": "L1 pc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "段落群 段落群1：段 1–7，意象 笑，功能 —",
+          "source": "L1 group 段落群1",
+          "anchor": {
+            "paras": [
+              1,
+              7
+            ],
+            "group": "段落群1"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L6-段落群2",
+        "layer": "L6",
+        "title": "段落群核验",
+        "subject": {
+          "kind": "group",
+          "id": "段落群2",
+          "anchor": {
+            "paras": [
+              8,
+              13
+            ],
+            "group": "段落群2",
+            "unitPlot": "u1",
+            "core": "pc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+          "source": "L1 pc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "段落群 段落群2：段 8–13，意象 长衫/破夹袄，功能 —",
+          "source": "L1 group 段落群2",
+          "anchor": {
+            "paras": [
+              8,
+              13
+            ],
+            "group": "段落群2"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L5-n1",
+        "layer": "L5",
+        "title": "节点核验",
+        "subject": {
+          "kind": "node",
+          "id": "n1",
+          "anchor": {
+            "para": 4,
+            "group": "段落群1",
+            "unitPlot": "u1",
+            "core": "pc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+          "source": "L1 pc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "起点：段 4，群 段落群1，v=0.75",
+          "source": "L2 n1",
+          "anchor": {
+            "para": 4,
+            "group": "段落群1",
+            "unitPlot": "u1",
+            "core": "pc1"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L5-n2",
+        "layer": "L5",
+        "title": "节点核验",
+        "subject": {
+          "kind": "node",
+          "id": "n2",
+          "anchor": {
+            "para": 11,
+            "group": "段落群2",
+            "unitPlot": "u1",
+            "core": "pc1"
+          }
+        },
+        "upper": {
+          "claim": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）",
+          "source": "L1 pc1.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc1"
+          },
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "终点：段 11，群 段落群2，v=-0.42857142857142855",
+          "source": "L2 n2",
+          "anchor": {
+            "para": 11,
+            "group": "段落群2",
+            "unitPlot": "u1",
+            "core": "pc1"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L5-n3",
+        "layer": "L5",
+        "title": "节点核验",
+        "subject": {
+          "kind": "node",
+          "id": "n3",
+          "anchor": {
+            "para": 4,
+            "group": "段落群1",
+            "unitPlot": "u2",
+            "core": "pc2"
+          }
+        },
+        "upper": {
+          "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+          "source": "L1 pc2.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc2"
+          },
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "起点：段 4，群 段落群1，v=0.75",
+          "source": "L2 n3",
+          "anchor": {
+            "para": 4,
+            "group": "段落群1",
+            "unitPlot": "u2",
+            "core": "pc2"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      },
+      {
+        "id": "chk-L5-n4",
+        "layer": "L5",
+        "title": "节点核验",
+        "subject": {
+          "kind": "node",
+          "id": "n4",
+          "anchor": {
+            "para": 11,
+            "group": "段落群2",
+            "unitPlot": "u2",
+            "core": "pc2"
+          }
+        },
+        "upper": {
+          "claim": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）",
+          "source": "L1 pc2.process",
+          "anchor": {
+            "paras": [
+              1,
+              13
+            ],
+            "core": "pc2"
+          },
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ]
+        },
+        "lower": {
+          "claim": "终点：段 11，群 段落群2，v=-0.42857142857142855",
+          "source": "L2 n4",
+          "anchor": {
+            "para": 11,
+            "group": "段落群2",
+            "unitPlot": "u2",
+            "core": "pc2"
+          },
+          "evidence": []
+        },
+        "diff": null,
+        "verdict": "一致",
+        "confidence": {
+          "level": "高",
+          "why": "核心有事件卡/直接证据"
+        },
+        "gate": {
+          "blockedBy": null
+        }
+      }
+    ],
+    "failures": []
+  },
+  "failures": [],
+  "engine": {
+    "version": "0.5.14",
+    "loadedAt": "2026-12-11T17:22:17.652Z",
+    "pure": true
+  },
+  "input": {
+    "title": "（存档示例）孔乙己",
+    "paras": 13,
+    "chars": 2601,
+    "annotated": true,
+    "granularity": null,
+    "cards": 12
+  },
+  "steps": [
+    {
+      "id": "whole",
+      "no": 1,
+      "name": "全文",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "extract",
+      "no": 2,
+      "name": "抽线 + 炼卡",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "network",
+      "no": 3,
+      "name": "线关联 + 卡组网",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "cross",
+      "no": 4,
+      "name": "线 × 卡（按位置）",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "nodes",
+      "no": 5,
+      "name": "节点核验",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "groups",
+      "no": 6,
+      "name": "段落群核验",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "arcs",
+      "no": 7,
+      "name": "单元剧情核验",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "stories",
+      "no": 8,
+      "name": "单元故事核验（含全文闭合）",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "devices",
+      "no": 9,
+      "name": "手法",
+      "status": "定",
+      "why": null
+    },
+    {
+      "id": "text",
+      "no": 10,
+      "name": "文字",
+      "status": "定",
+      "why": null
+    }
+  ],
+  "anchors": {
+    "paras": "1..13",
+    "aliases": {
+      "arc": "unitPlots",
+      "story": "whole"
+    },
+    "chapters": [
+      {
+        "id": "ch1",
+        "paras": [
+          1,
+          4
+        ],
+        "summary": "咸亨酒店里的孔乙己",
+        "startsUnit": true,
+        "endsUnit": false,
+        "flashback": false
+      },
+      {
+        "id": "ch2",
+        "paras": [
+          5,
+          9
+        ],
+        "summary": "偷书与被打断腿",
+        "startsUnit": false,
+        "endsUnit": true,
+        "flashback": false
+      },
+      {
+        "id": "ch3",
+        "paras": [
+          10,
+          13
+        ],
+        "summary": "最后一次来与大约死了",
+        "startsUnit": false,
+        "endsUnit": true,
+        "flashback": false
+      }
+    ],
+    "groups": [
+      {
+        "id": "段落群1",
+        "paras": [
+          1,
+          7
+        ],
+        "images": [
+          "i1"
+        ],
+        "imageNames": [
+          "笑"
+        ],
+        "chapters": [
+          "ch1",
+          "ch2"
+        ],
+        "crossChapter": true,
+        "source": "意象卡"
+      },
+      {
+        "id": "段落群2",
+        "paras": [
+          8,
+          13
+        ],
+        "images": [
+          "i2"
+        ],
+        "imageNames": [
+          "长衫/破夹袄"
+        ],
+        "chapters": [
+          "ch2",
+          "ch3"
+        ],
+        "crossChapter": true,
+        "source": "意象卡"
+      }
+    ],
+    "cores": [
+      {
+        "id": "pc1",
+        "level": "unitPlotCore",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 11,
+              "quote": "中秋过后，秋风是一天凉比一天，看看将近初冬；我整"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        },
+        "source": "工具自推",
+        "confidence": "高"
+      },
+      {
+        "id": "pc2",
+        "level": "unitPlotCore",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "process": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "evidence": [
+            {
+              "para": 5,
+              "quote": "听人家背地里谈论，孔乙己原来也读过书，但终于没有"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        },
+        "source": "工具自推",
+        "confidence": "高"
+      },
+      {
+        "id": "sc1",
+        "level": "unitStoryCore",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [
+          "u1",
+          "u2"
+        ],
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 0,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）"
+        },
+        "source": "工具自推（聚合）",
+        "confidence": "中"
+      },
+      {
+        "id": "wc1",
+        "level": "wholeCore",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [],
+        "process": {
+          "before": "拿「没进学」取笑",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 0,
+          "evidence": [
+            {
+              "para": 6,
+              "quote": "孔乙己喝过半碗酒，涨红的脸色渐渐复了原，旁人便又"
+            },
+            {
+              "para": 10,
+              "quote": "有一天，大约是中秋前的两三天，掌柜正在慢慢的结帐"
+            }
+          ],
+          "text": "从「拿「没进学」取笑」到「偷到丁举人家，被打折腿」（2 个单元剧情聚合）（向下，幅度 0.0 级）（全文聚合）"
+        },
+        "source": "工具自推（聚合）",
+        "confidence": "中"
+      }
+    ],
+    "unitPlots": [
+      {
+        "id": "u1",
+        "core": "pc1",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 3
+      },
+      {
+        "id": "u2",
+        "core": "pc2",
+        "paras": [
+          1,
+          13
+        ],
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "radiusGroups": 3
+      }
+    ],
+    "unitStories": [
+      {
+        "id": "us1",
+        "core": "sc1",
+        "paras": [
+          1,
+          13
+        ],
+        "unitPlots": [
+          "u1",
+          "u2"
+        ]
+      }
+    ],
+    "whole": {
+      "id": "whole",
+      "paras": [
+        1,
+        13
+      ],
+      "core": "wc1",
+      "status": "定"
+    },
+    "nodes": [
+      {
+        "id": "n1",
+        "para": 4,
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "core": "pc1",
+        "kind": "起点",
+        "value": 0.75,
+        "weight": 1.375,
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc1",
+          "unitPlotId": "u1",
+          "label": "单元剧情 u1 / 核心 pc1 的起点"
+        },
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      {
+        "id": "n2",
+        "para": 11,
+        "group": "段落群2",
+        "unitPlot": "u1",
+        "core": "pc1",
+        "kind": "终点",
+        "value": -0.42857142857142855,
+        "weight": 1.607142857142857,
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc1",
+          "unitPlotId": "u1",
+          "label": "单元剧情 u1 / 核心 pc1 的终点"
+        },
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u1",
+          "core": "pc1"
+        }
+      },
+      {
+        "id": "n3",
+        "para": 4,
+        "group": "段落群1",
+        "unitPlot": "u2",
+        "core": "pc2",
+        "kind": "起点",
+        "value": 0.75,
+        "weight": 1.375,
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc2",
+          "unitPlotId": "u2",
+          "label": "单元剧情 u2 / 核心 pc2 的起点"
+        },
+        "anchor": {
+          "para": 4,
+          "group": "段落群1",
+          "unitPlot": "u2",
+          "core": "pc2"
+        }
+      },
+      {
+        "id": "n4",
+        "para": 11,
+        "group": "段落群2",
+        "unitPlot": "u2",
+        "core": "pc2",
+        "kind": "终点",
+        "value": -0.42857142857142855,
+        "weight": 1.607142857142857,
+        "belongsTo": {
+          "level": "unitPlotCore",
+          "coreId": "pc2",
+          "unitPlotId": "u2",
+          "label": "单元剧情 u2 / 核心 pc2 的终点"
+        },
+        "anchor": {
+          "para": 11,
+          "group": "段落群2",
+          "unitPlot": "u2",
+          "core": "pc2"
+        }
+      }
+    ],
+    "nodeRadiations": [
+      {
+        "node": "n1",
+        "core": "pc1",
+        "unitPlot": "u1",
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          13
+        ],
+        "radiusGroups": 1
+      },
+      {
+        "node": "n2",
+        "core": "pc1",
+        "unitPlot": "u1",
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          13
+        ],
+        "radiusGroups": 2
+      },
+      {
+        "node": "n3",
+        "core": "pc2",
+        "unitPlot": "u2",
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          13
+        ],
+        "radiusGroups": 1
+      },
+      {
+        "node": "n4",
+        "core": "pc2",
+        "unitPlot": "u2",
+        "groups": [
+          "段落群1",
+          "段落群2"
+        ],
+        "paras": [
+          1,
+          13
+        ],
+        "radiusGroups": 2
+      }
+    ],
+    "fluctuationLines": [
+      {
+        "id": "fl-pc1",
+        "core": "pc1",
+        "unitPlot": "u1",
+        "source": "L1 核心过程 + L1 群级 token（不重扫段落）",
+        "derivedFrom": [
+          "L1 pc1.process",
+          "L1 groupValues"
+        ],
+        "sampling": "group（段落群均值）",
+        "points": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855
+          }
+        ],
+        "pointsDense": 8,
+        "anchors": {
+          "before": "拿「没进学」取笑",
+          "after": "拿偷东西取笑",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "text": "从「拿「没进学」取笑」到「拿偷东西取笑」（向下，幅度 1.2 级）"
+        }
+      },
+      {
+        "id": "fl-pc2",
+        "core": "pc2",
+        "unitPlot": "u2",
+        "source": "L1 核心过程 + L1 群级 token（不重扫段落）",
+        "derivedFrom": [
+          "L1 pc2.process",
+          "L1 groupValues"
+        ],
+        "sampling": "group（段落群均值）",
+        "points": [
+          {
+            "groupId": "段落群1",
+            "para": 4,
+            "v": 0.75
+          },
+          {
+            "groupId": "段落群2",
+            "para": 11,
+            "v": -0.42857142857142855
+          }
+        ],
+        "pointsDense": 8,
+        "anchors": {
+          "before": "偶尔偷东西",
+          "after": "偷到丁举人家，被打折腿",
+          "direction": -1,
+          "amplitude": 1.1785714285714286,
+          "text": "从「偶尔偷东西」到「偷到丁举人家，被打折腿」（向下，幅度 1.2 级）"
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "i1",
+        "kind": "意象",
+        "name": "笑",
+        "establishedAt": 1,
+        "lastFillAt": 7,
+        "states": [
+          {
+            "para": 1,
+            "state": "看客的笑"
+          },
+          {
+            "para": 2,
+            "state": "看客的笑"
+          },
+          {
+            "para": 3,
+            "state": "看客的笑"
+          },
+          {
+            "para": 4,
+            "state": "看客的笑"
+          },
+          {
+            "para": 5,
+            "state": "看客的笑"
+          },
+          {
+            "para": 6,
+            "state": "看客的笑"
+          },
+          {
+            "para": 7,
+            "state": "看客的笑"
+          }
+        ],
+        "changes": [],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "i2",
+        "kind": "意象",
+        "name": "长衫/破夹袄",
+        "establishedAt": 8,
+        "lastFillAt": 13,
+        "states": [
+          {
+            "para": 8,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 9,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 10,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 11,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 12,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 13,
+            "state": "长衫 → 破夹袄"
+          }
+        ],
+        "changes": [],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "w3",
+        "kind": "世界背景",
+        "name": "鲁镇",
+        "establishedAt": 1,
+        "lastFillAt": 5,
+        "states": [
+          {
+            "para": 1,
+            "state": "长衫客踱进隔壁要酒要菜，短衣帮站柜台外喝"
+          },
+          {
+            "para": 5,
+            "state": "读过书却没进学的人，只能站着喝"
+          }
+        ],
+        "changes": [
+          {
+            "at": 5,
+            "from": "长衫客踱进隔壁要酒要菜，短衣帮站柜台外喝",
+            "to": "读过书却没进学的人，只能站着喝"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "r4",
+        "kind": "角色",
+        "name": "孔乙己",
+        "establishedAt": 4,
+        "lastFillAt": 11,
+        "states": [
+          {
+            "para": 4,
+            "state": "站着喝酒而穿长衫的唯一的人"
+          },
+          {
+            "para": 10,
+            "state": "偷到丁举人家，被打折了腿"
+          },
+          {
+            "para": 11,
+            "state": "破夹袄、盘着两腿，垫一个蒲包"
+          }
+        ],
+        "changes": [
+          {
+            "at": 10,
+            "from": "站着喝酒而穿长衫的唯一的人",
+            "to": "偷到丁举人家，被打折了腿"
+          },
+          {
+            "at": 11,
+            "from": "偷到丁举人家，被打折了腿",
+            "to": "破夹袄、盘着两腿，垫一个蒲包"
+          }
+        ],
+        "breaks": 0,
+        "links": [
+          {
+            "to": "长衫",
+            "kind": "使用"
+          },
+          {
+            "to": "茴香豆",
+            "kind": "使用"
+          },
+          {
+            "to": "取笑类",
+            "kind": "参与"
+          }
+        ]
+      },
+      {
+        "id": "r5",
+        "kind": "角色",
+        "name": "我",
+        "establishedAt": 2,
+        "lastFillAt": 7,
+        "states": [
+          {
+            "para": 2,
+            "state": "十二岁起在咸亨当伙计"
+          },
+          {
+            "para": 7,
+            "state": "跟着笑，掌柜不责备"
+          }
+        ],
+        "changes": [
+          {
+            "at": 7,
+            "from": "十二岁起在咸亨当伙计",
+            "to": "跟着笑，掌柜不责备"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "r6",
+        "kind": "角色",
+        "name": "掌柜",
+        "establishedAt": 3,
+        "lastFillAt": 12,
+        "states": [
+          {
+            "para": 3,
+            "state": "一副凶脸孔"
+          },
+          {
+            "para": 11,
+            "state": "照旧笑着揭他的短"
+          },
+          {
+            "para": 12,
+            "state": "只记着他欠十九个钱"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "一副凶脸孔",
+            "to": "照旧笑着揭他的短"
+          },
+          {
+            "at": 12,
+            "from": "照旧笑着揭他的短",
+            "to": "只记着他欠十九个钱"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "o7",
+        "kind": "道具",
+        "name": "长衫",
+        "establishedAt": 4,
+        "lastFillAt": 11,
+        "states": [
+          {
+            "para": 4,
+            "state": "穿长衫站着喝"
+          },
+          {
+            "para": 11,
+            "state": "换成一件破夹袄"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "穿长衫站着喝",
+            "to": "换成一件破夹袄"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "o8",
+        "kind": "道具",
+        "name": "茴香豆",
+        "establishedAt": 8,
+        "lastFillAt": 8,
+        "states": [
+          {
+            "para": 8,
+            "state": "一人一颗"
+          },
+          {
+            "para": 8,
+            "state": "孩子不散，他罩住碟子说多乎哉不多也"
+          }
+        ],
+        "changes": [
+          {
+            "at": 8,
+            "from": "一人一颗",
+            "to": "孩子不散，他罩住碟子说多乎哉不多也"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "i9",
+        "kind": "环境",
+        "name": "咸亨酒店",
+        "establishedAt": 1,
+        "lastFillAt": 1,
+        "states": [
+          {
+            "para": 1,
+            "state": "当街一个曲尺形的大柜台"
+          }
+        ],
+        "changes": [],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "x10",
+        "kind": "关系",
+        "name": "孔乙己与看客",
+        "establishedAt": 6,
+        "lastFillAt": 11,
+        "states": [
+          {
+            "para": 6,
+            "state": "拿他取笑、哄笑"
+          },
+          {
+            "para": 11,
+            "state": "照旧拿他取笑"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "拿他取笑、哄笑",
+            "to": "照旧拿他取笑"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      },
+      {
+        "id": "e11",
+        "kind": "事件",
+        "name": "取笑类",
+        "establishedAt": 6,
+        "lastFillAt": 11,
+        "states": [
+          {
+            "para": 6,
+            "state": "拿「没进学」取笑"
+          },
+          {
+            "para": 11,
+            "state": "拿偷东西取笑"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "拿「没进学」取笑",
+            "to": "拿偷东西取笑"
+          }
+        ],
+        "breaks": 0,
+        "links": [
+          {
+            "to": "偷书类",
+            "kind": "因果"
+          }
+        ]
+      },
+      {
+        "id": "e12",
+        "kind": "事件",
+        "name": "偷书类",
+        "establishedAt": 5,
+        "lastFillAt": 10,
+        "states": [
+          {
+            "para": 5,
+            "state": "偶尔偷东西"
+          },
+          {
+            "para": 10,
+            "state": "偷到丁举人家，被打折腿"
+          }
+        ],
+        "changes": [
+          {
+            "at": 10,
+            "from": "偶尔偷东西",
+            "to": "偷到丁举人家，被打折腿"
+          }
+        ],
+        "breaks": 0,
+        "links": []
+      }
+    ],
+    "lines": [
+      {
+        "id": "line-atmos",
+        "name": "氛围线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": null,
+        "turns": [],
+        "points": 13,
+        "pointsDense": 13,
+        "calibration": null,
+        "features": {
+          "slope": 1.42,
+          "drift": -1,
+          "mono": 0.38,
+          "plateau": 1,
+          "peaks": 3,
+          "valleys": 3
+        }
+      },
+      {
+        "id": "line-plot",
+        "name": "剧情线·明线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "常日里的笑，一直笑到他被打断腿；他最后一次来，还是被笑",
+        "turns": [
+          {
+            "para": 9,
+            "dir": -1
+          },
+          {
+            "para": 10,
+            "dir": -1
+          },
+          {
+            "para": 13,
+            "dir": -1
+          }
+        ],
+        "points": 3,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 1,
+          "agree": 1,
+          "oppose": 0,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      },
+      {
+        "id": "line-psych",
+        "name": "心理线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "我（小伙计）从跟着笑的旁观者，到最后不敢看、只记得那双手",
+        "turns": [
+          {
+            "para": 11,
+            "dir": -1
+          }
+        ],
+        "points": 1,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 3,
+          "agree": 2,
+          "oppose": 1,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      },
+      {
+        "id": "line-role",
+        "name": "角色线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "孔乙己一路往下：穿长衫站着喝 → 破夹袄、盘着两腿用手走来",
+        "turns": [
+          {
+            "para": 10,
+            "dir": -1
+          },
+          {
+            "para": 11,
+            "dir": -1
+          }
+        ],
+        "points": 2,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 2,
+          "agree": 1,
+          "oppose": 1,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      },
+      {
+        "id": "line-theme",
+        "name": "剧情线·暗线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "看客的笑——全文没有一个人真的同情他",
+        "turns": [
+          {
+            "para": 11,
+            "dir": -1
+          }
+        ],
+        "points": 1,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 0,
+          "agree": 0,
+          "oppose": 0,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      },
+      {
+        "id": "line-logic",
+        "name": "逻辑线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "偷书 → 被丁举人打折腿 → 不能再来 → 大约死了",
+        "turns": [
+          {
+            "para": 10,
+            "dir": -1
+          }
+        ],
+        "points": 1,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 1,
+          "agree": 1,
+          "oppose": 0,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      },
+      {
+        "id": "line-time",
+        "name": "时间线",
+        "kind": "曲线",
+        "status": "定",
+        "whole": "正叙：中秋前 → 中秋后 → 年关 → 现在",
+        "turns": [],
+        "points": 0,
+        "pointsDense": 13,
+        "calibration": {
+          "points": 0,
+          "agree": 0,
+          "oppose": 0,
+          "flat": 0
+        },
+        "features": {
+          "slope": 0,
+          "drift": 0,
+          "mono": 0,
+          "plateau": 12,
+          "peaks": 1,
+          "valleys": 0
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "step": "extract",
+      "id": "card-i1",
+      "name": "卡组·意象",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "i1",
+        "kind": "意象",
+        "name": "笑",
+        "states": [
+          {
+            "para": 1,
+            "state": "看客的笑"
+          },
+          {
+            "para": 2,
+            "state": "看客的笑"
+          },
+          {
+            "para": 3,
+            "state": "看客的笑"
+          },
+          {
+            "para": 4,
+            "state": "看客的笑"
+          },
+          {
+            "para": 5,
+            "state": "看客的笑"
+          },
+          {
+            "para": 6,
+            "state": "看客的笑"
+          },
+          {
+            "para": 7,
+            "state": "看客的笑"
+          }
+        ],
+        "changes": [],
+        "span": 6,
+        "toEnd": 6
+      },
+      "level": "状态没变",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-i2",
+      "name": "卡组·意象",
+      "anchor": {
+        "paras": [
+          8,
+          8
+        ],
+        "para": 8,
+        "chapter": "ch2",
+        "group": "段落群2",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "i2",
+        "kind": "意象",
+        "name": "长衫/破夹袄",
+        "states": [
+          {
+            "para": 8,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 9,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 10,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 11,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 12,
+            "state": "长衫 → 破夹袄"
+          },
+          {
+            "para": 13,
+            "state": "长衫 → 破夹袄"
+          }
+        ],
+        "changes": [],
+        "span": 5,
+        "toEnd": 0
+      },
+      "level": "状态没变",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-w3",
+      "name": "卡组·世界背景",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "w3",
+        "kind": "世界背景",
+        "name": "鲁镇",
+        "states": [
+          {
+            "para": 1,
+            "state": "长衫客踱进隔壁要酒要菜，短衣帮站柜台外喝"
+          },
+          {
+            "para": 5,
+            "state": "读过书却没进学的人，只能站着喝"
+          }
+        ],
+        "changes": [
+          {
+            "at": 5,
+            "from": "长衫客踱进隔壁要酒要菜，短衣帮站柜台外喝",
+            "to": "读过书却没进学的人，只能站着喝",
+            "line": null,
+            "near": false
+          }
+        ],
+        "span": 4,
+        "toEnd": 8
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-r4",
+      "name": "卡组·角色",
+      "anchor": {
+        "paras": [
+          4,
+          4
+        ],
+        "para": 4,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "r4",
+        "kind": "角色",
+        "name": "孔乙己",
+        "states": [
+          {
+            "para": 4,
+            "state": "站着喝酒而穿长衫的唯一的人"
+          },
+          {
+            "para": 10,
+            "state": "偷到丁举人家，被打折了腿"
+          },
+          {
+            "para": 11,
+            "state": "破夹袄、盘着两腿，垫一个蒲包"
+          }
+        ],
+        "changes": [
+          {
+            "at": 10,
+            "from": "站着喝酒而穿长衫的唯一的人",
+            "to": "偷到丁举人家，被打折了腿",
+            "line": "剧情线·明线",
+            "near": false
+          },
+          {
+            "at": 11,
+            "from": "偷到丁举人家，被打折了腿",
+            "to": "破夹袄、盘着两腿，垫一个蒲包",
+            "line": "心理线",
+            "near": false
+          }
+        ],
+        "span": 7,
+        "toEnd": 2
+      },
+      "level": "2 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-r5",
+      "name": "卡组·角色",
+      "anchor": {
+        "paras": [
+          2,
+          2
+        ],
+        "para": 2,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "r5",
+        "kind": "角色",
+        "name": "我",
+        "states": [
+          {
+            "para": 2,
+            "state": "十二岁起在咸亨当伙计"
+          },
+          {
+            "para": 7,
+            "state": "跟着笑，掌柜不责备"
+          }
+        ],
+        "changes": [
+          {
+            "at": 7,
+            "from": "十二岁起在咸亨当伙计",
+            "to": "跟着笑，掌柜不责备",
+            "line": null,
+            "near": false
+          }
+        ],
+        "span": 5,
+        "toEnd": 6
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-r6",
+      "name": "卡组·角色",
+      "anchor": {
+        "paras": [
+          3,
+          3
+        ],
+        "para": 3,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "r6",
+        "kind": "角色",
+        "name": "掌柜",
+        "states": [
+          {
+            "para": 3,
+            "state": "一副凶脸孔"
+          },
+          {
+            "para": 11,
+            "state": "照旧笑着揭他的短"
+          },
+          {
+            "para": 12,
+            "state": "只记着他欠十九个钱"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "一副凶脸孔",
+            "to": "照旧笑着揭他的短",
+            "line": "心理线",
+            "near": false
+          },
+          {
+            "at": 12,
+            "from": "照旧笑着揭他的短",
+            "to": "只记着他欠十九个钱",
+            "line": "剧情线·明线",
+            "near": true
+          }
+        ],
+        "span": 9,
+        "toEnd": 1
+      },
+      "level": "2 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-o7",
+      "name": "卡组·道具",
+      "anchor": {
+        "paras": [
+          4,
+          4
+        ],
+        "para": 4,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "o7",
+        "kind": "道具",
+        "name": "长衫",
+        "states": [
+          {
+            "para": 4,
+            "state": "穿长衫站着喝"
+          },
+          {
+            "para": 11,
+            "state": "换成一件破夹袄"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "穿长衫站着喝",
+            "to": "换成一件破夹袄",
+            "line": "心理线",
+            "near": false
+          }
+        ],
+        "span": 7,
+        "toEnd": 2
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-o8",
+      "name": "卡组·道具",
+      "anchor": {
+        "paras": [
+          8,
+          8
+        ],
+        "para": 8,
+        "chapter": "ch2",
+        "group": "段落群2",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "o8",
+        "kind": "道具",
+        "name": "茴香豆",
+        "states": [
+          {
+            "para": 8,
+            "state": "一人一颗"
+          },
+          {
+            "para": 8,
+            "state": "孩子不散，他罩住碟子说多乎哉不多也"
+          }
+        ],
+        "changes": [
+          {
+            "at": 8,
+            "from": "一人一颗",
+            "to": "孩子不散，他罩住碟子说多乎哉不多也",
+            "line": "剧情线·明线",
+            "near": true
+          }
+        ],
+        "span": 0,
+        "toEnd": 5
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-i9",
+      "name": "卡组·环境",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "i9",
+        "kind": "环境",
+        "name": "咸亨酒店",
+        "states": [
+          {
+            "para": 1,
+            "state": "当街一个曲尺形的大柜台"
+          }
+        ],
+        "changes": [],
+        "span": 0,
+        "toEnd": 12
+      },
+      "level": "只有一个状态",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-x10",
+      "name": "卡组·关系",
+      "anchor": {
+        "paras": [
+          6,
+          6
+        ],
+        "para": 6,
+        "chapter": "ch2",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "x10",
+        "kind": "关系",
+        "name": "孔乙己与看客",
+        "states": [
+          {
+            "para": 6,
+            "state": "拿他取笑、哄笑"
+          },
+          {
+            "para": 11,
+            "state": "照旧拿他取笑"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "拿他取笑、哄笑",
+            "to": "照旧拿他取笑",
+            "line": "心理线",
+            "near": false
+          }
+        ],
+        "span": 5,
+        "toEnd": 2
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-e11",
+      "name": "卡组·事件",
+      "anchor": {
+        "paras": [
+          6,
+          6
+        ],
+        "para": 6,
+        "chapter": "ch2",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "e11",
+        "kind": "事件",
+        "name": "取笑类",
+        "states": [
+          {
+            "para": 6,
+            "state": "拿「没进学」取笑"
+          },
+          {
+            "para": 11,
+            "state": "拿偷东西取笑"
+          }
+        ],
+        "changes": [
+          {
+            "at": 11,
+            "from": "拿「没进学」取笑",
+            "to": "拿偷东西取笑",
+            "line": "心理线",
+            "near": false
+          }
+        ],
+        "span": 5,
+        "toEnd": 2
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-e12",
+      "name": "卡组·事件",
+      "anchor": {
+        "paras": [
+          5,
+          5
+        ],
+        "para": 5,
+        "chapter": "ch2",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "id": "e12",
+        "kind": "事件",
+        "name": "偷书类",
+        "states": [
+          {
+            "para": 5,
+            "state": "偶尔偷东西"
+          },
+          {
+            "para": 10,
+            "state": "偷到丁举人家，被打折腿"
+          }
+        ],
+        "changes": [
+          {
+            "at": 10,
+            "from": "偶尔偷东西",
+            "to": "偷到丁举人家，被打折腿",
+            "line": "剧情线·明线",
+            "near": false
+          }
+        ],
+        "span": 5,
+        "toEnd": 3
+      },
+      "level": "1 次状态变化",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡是一套带时间戳的卡组，由时间线串联，并与其他线产生联系"
+    },
+    {
+      "step": "extract",
+      "id": "card-image",
+      "name": "卡·意象",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "cards": [
+          {
+            "name": "笑",
+            "at": 1,
+            "entries": 7
+          },
+          {
+            "name": "长衫/破夹袄",
+            "at": 8,
+            "entries": 6
+          }
+        ]
+      },
+      "level": "反复出现",
+      "gated": false,
+      "basis": "作者 2026-12-01：意象不能当线看，属于卡"
+    },
+    {
+      "step": "network",
+      "id": "card-network",
+      "name": "卡·关系网",
+      "anchor": {
+        "paras": [
+          6,
+          6
+        ],
+        "para": 6,
+        "chapter": "ch2",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "edges": [
+          {
+            "id": "x10",
+            "name": "孔乙己与看客",
+            "at": 6,
+            "changes": 1
+          }
+        ],
+        "totalChanges": 1
+      },
+      "level": "关系在变",
+      "gated": false,
+      "basis": "作者 2026-12-01：关系 / 互动网络属于「卡」这边"
+    },
+    {
+      "step": "network",
+      "id": "card-net",
+      "name": "卡·网络",
+      "anchor": {
+        "paras": null,
+        "para": null,
+        "chapter": null,
+        "group": null,
+        "unitPlot": null,
+        "unitStory": null,
+        "whole": "whole",
+        "core": null,
+        "node": null,
+        "aliases": {
+          "arc": null,
+          "story": "whole"
+        }
+      },
+      "value": {
+        "nodes": [
+          {
+            "name": "笑",
+            "kind": "意象"
+          },
+          {
+            "name": "长衫/破夹袄",
+            "kind": "意象"
+          },
+          {
+            "name": "鲁镇",
+            "kind": "世界背景"
+          },
+          {
+            "name": "孔乙己",
+            "kind": "角色"
+          },
+          {
+            "name": "我",
+            "kind": "角色"
+          },
+          {
+            "name": "掌柜",
+            "kind": "角色"
+          },
+          {
+            "name": "长衫",
+            "kind": "道具"
+          },
+          {
+            "name": "茴香豆",
+            "kind": "道具"
+          },
+          {
+            "name": "咸亨酒店",
+            "kind": "环境"
+          },
+          {
+            "name": "孔乙己与看客",
+            "kind": "关系"
+          },
+          {
+            "name": "取笑类",
+            "kind": "事件"
+          },
+          {
+            "name": "偷书类",
+            "kind": "事件"
+          }
+        ],
+        "edges": [
+          {
+            "from": "孔乙己",
+            "to": "长衫",
+            "kind": "使用"
+          },
+          {
+            "from": "孔乙己",
+            "to": "茴香豆",
+            "kind": "使用"
+          },
+          {
+            "from": "孔乙己",
+            "to": "取笑类",
+            "kind": "参与"
+          },
+          {
+            "from": "取笑类",
+            "to": "偷书类",
+            "kind": "因果"
+          }
+        ],
+        "crossKind": 3
+      },
+      "level": "4 条边（跨类 3）",
+      "gated": false,
+      "basis": "作者 2026-12-01：卡与卡之间（同类、跨类）都要建网络"
+    },
+    {
+      "step": "cross",
+      "id": "cross-weather",
+      "name": "卡×线·天气",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "env": [
+          {
+            "name": "咸亨酒店",
+            "at": 1
+          }
+        ],
+        "timePoints": []
+      },
+      "level": "只有环境卡，没有时间线",
+      "gated": false,
+      "basis": "作者 2026-12-01：天气是时间线和环境卡相交的结果"
+    },
+    {
+      "step": "text",
+      "id": "para-link",
+      "name": "段与段·串联",
+      "anchor": {
+        "paras": null,
+        "para": null,
+        "chapter": null,
+        "group": null,
+        "unitPlot": null,
+        "unitStory": null,
+        "whole": "whole",
+        "core": null,
+        "node": null,
+        "aliases": {
+          "arc": null,
+          "story": "whole"
+        }
+      },
+      "value": {
+        "pairs": 24,
+        "ok": 12,
+        "coverage": 1,
+        "kinds": [
+          "时间跳跃",
+          "相同实体"
+        ]
+      },
+      "level": "接得上",
+      "gated": false,
+      "basis": "衔接模块（串口 / 代词 / 共同要素）"
+    },
+    {
+      "step": "text",
+      "id": "sent-break",
+      "name": "句与句·断句",
+      "anchor": {
+        "paras": null,
+        "para": null,
+        "chapter": null,
+        "group": null,
+        "unitPlot": null,
+        "unitStory": null,
+        "whole": "whole",
+        "core": null,
+        "node": null,
+        "aliases": {
+          "arc": null,
+          "story": "whole"
+        }
+      },
+      "value": {
+        "sentences": 125,
+        "broken": 3
+      },
+      "level": "有断句问题",
+      "gated": false,
+      "basis": "语言文字模块（断句）"
+    },
+    {
+      "step": "text",
+      "id": "sent-long",
+      "name": "句与句·一口气",
+      "anchor": {
+        "paras": [
+          1,
+          1
+        ],
+        "para": 1,
+        "chapter": "ch1",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": null,
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "long": 10
+      },
+      "level": "有长句",
+      "gated": false,
+      "basis": "作者 2026-11-14：段落长度、断句、具体化"
+    },
+    {
+      "step": "text",
+      "id": "clause-bloat",
+      "name": "句内结构·臃肿",
+      "anchor": {
+        "paras": null,
+        "para": null,
+        "chapter": null,
+        "group": null,
+        "unitPlot": null,
+        "unitStory": null,
+        "whole": "whole",
+        "core": null,
+        "node": null,
+        "aliases": {
+          "arc": null,
+          "story": "whole"
+        }
+      },
+      "value": {
+        "bloat": 2,
+        "concrete": 0.984,
+        "floating": 2
+      },
+      "level": "一句挤了多件事",
+      "gated": false,
+      "basis": "语言文字模块（臃肿 / 具体化 / 悬空情感）"
+    },
+    {
+      "step": "text",
+      "id": "more-repeat",
+      "name": "其他·重复",
+      "anchor": {
+        "paras": [
+          10,
+          10
+        ],
+        "para": 10,
+        "chapter": "ch3",
+        "group": "段落群2",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n2",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": [
+        {
+          "gram": "还欠十九",
+          "n": 4,
+          "paras": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "gram": "欠十九个",
+          "n": 4,
+          "paras": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "gram": "十九个钱",
+          "n": 4,
+          "paras": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "gram": "九个钱呢",
+          "n": 4,
+          "paras": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "gram": "了孔乙己",
+          "n": 3,
+          "paras": [
+            5,
+            7,
+            8
+          ]
+        }
+      ],
+      "level": "有几处重复",
+      "gated": false,
+      "basis": "作者 2026-12-01：更细的地方"
+    },
+    {
+      "step": "text",
+      "id": "more-punct",
+      "name": "其他·标点",
+      "anchor": {
+        "paras": null,
+        "para": null,
+        "chapter": null,
+        "group": null,
+        "unitPlot": null,
+        "unitStory": null,
+        "whole": "whole",
+        "core": null,
+        "node": null,
+        "aliases": {
+          "arc": null,
+          "story": "whole"
+        }
+      },
+      "value": {
+        "sentences": 120,
+        "ellipsis": 10,
+        "bangs": 13,
+        "heavy": true
+      },
+      "level": "标点用得重",
+      "gated": false,
+      "basis": "作者 2026-12-01：更细的地方"
+    },
+    {
+      "id": "narr_chain_1",
+      "name": "叙事·逻辑链 1",
+      "anchor": {
+        "paras": [
+          5,
+          5
+        ],
+        "para": 5,
+        "chapter": "ch2",
+        "group": "段落群1",
+        "unitPlot": "u1",
+        "unitStory": "us1",
+        "whole": "whole",
+        "core": "pc1",
+        "node": "n1",
+        "aliases": {
+          "arc": "u1",
+          "story": "whole"
+        }
+      },
+      "value": {
+        "slots": [
+          {
+            "key": "因",
+            "n": 1
+          },
+          {
+            "key": "过程",
+            "n": 2
+          },
+          {
+            "key": "果",
+            "n": 1
+          }
+        ]
+      },
+      "level": "完整",
+      "gated": false,
+      "basis": "作者 2026-12-08：核心事件 = 一条完整的逻辑链（因 → 过程 → 果）"
+    }
+  ],
+  "warnings": [
+    "卡组「鲁镇」在段 5 从「长衫客踱进隔壁要酒要菜，短衣帮站柜台外喝」变成「读过书却没进学的人，只能站着喝」，但同一处没有任何一条线在拐。**这是双边的**：要么是卡组的问题（这次变化没铺垫、读者不知道它怎么变的），要么是线的问题（该拐的地方没拐，情绪/剧情没跟上角色的变化）。（签名 bi:card:鲁镇:5）",
+    "卡组「我」在段 7 从「十二岁起在咸亨当伙计」变成「跟着笑，掌柜不责备」，但同一处没有任何一条线在拐。**这是双边的**：要么是卡组的问题（这次变化没铺垫、读者不知道它怎么变的），要么是线的问题（该拐的地方没拐，情绪/剧情没跟上角色的变化）。（签名 bi:card:我:7）",
+    "角色线在段 10 拐了向，但同一处没有任何卡组的状态在变。**这也是双边的**：要么是线的问题（这一拐没有来由，前面没给足底账），要么是卡组的问题（角色/背景/事件该跟着变却没标出来）。（签名 bi:line:角色线:10）",
+    "角色线在段 11 拐了向，但同一处没有任何卡组的状态在变。**这也是双边的**：要么是线的问题（这一拐没有来由，前面没给足底账），要么是卡组的问题（角色/背景/事件该跟着变却没标出来）。（签名 bi:line:角色线:11）",
+    "剧情线·暗线在段 11 拐了向，但同一处没有任何卡组的状态在变。**这也是双边的**：要么是线的问题（这一拐没有来由，前面没给足底账），要么是卡组的问题（角色/背景/事件该跟着变却没标出来）。（签名 bi:line:剧情线·暗线:11）",
+    "逻辑线在段 10 拐了向，但同一处没有任何卡组的状态在变。**这也是双边的**：要么是线的问题（这一拐没有来由，前面没给足底账），要么是卡组的问题（角色/背景/事件该跟着变却没标出来）。（签名 bi:line:逻辑线:10）",
+    "段 4（峰）这一处**一样手段都没有**，而两条线是此起彼伏——按作者口径这里该用「衔接与解释、收束同步」；没有手法，两条线为什么错开就没人解释，读者会觉得角色的反应没道理。",
+    "段 8（峰）这一处**一样手段都没有**，而两条线是此起彼伏——按作者口径这里该用「衔接与解释、收束同步」；没有手法，两条线为什么错开就没人解释，读者会觉得角色的反应没道理。",
+    "段 13（转向·剧情线·明线）这一处**一样手段都没有**，而两条线是同起同伏——按作者口径这里该用「转移注意力、防平滑」；没有手法，曲线就是一条平滑的坡，读者到这里会松。",
+    "段 11「侧写·拆散」：堆在一处——2 处却挤在段 6–11 这一小段里——作者 4.4.1 的坑：设定一股脑全塞一处，读者直接跳过。"
+  ],
+  "scores": {
+    "total": 61.4,
+    "full": 90,
+    "bonus": 4.2,
+    "resonance": {
+      "C": 0.53,
+      "factor": 1.02
+    },
+    "experience": {
+      "R": 0.9
+    },
+    "items": [
+      {
+        "key": "atmos",
+        "label": "氛围铺垫",
+        "got": 29.72,
+        "full": 40.75,
+        "detail": "13 段（合并后 13）、6 个拐点；最大落差 6 级、大落差 2 个；无载体跳变 0 处（0.0%）；功能熵 0.97；**样本小（<40 段）**，单段档位的变化就能动一两分，别拿这个数做精确定位"
+      },
+      {
+        "key": "fubi",
+        "label": "伏笔",
+        "got": 3.83,
+        "full": 4,
+        "detail": "1 条伏笔（短 1 / 长 0），计入 1 条"
+      },
+      {
+        "key": "desc",
+        "label": "描写叙述",
+        "got": 11.88,
+        "full": 15.75,
+        "detail": "标注列了 3 处该有承载物的地方，3 处真落了"
+      },
+      {
+        "key": "lang",
+        "label": "语言文字",
+        "got": 7.91,
+        "full": 10.5,
+        "detail": "段落结构 −2.00，断句 −0.75，具体化 98%"
+      },
+      {
+        "key": "logic",
+        "label": "逻辑",
+        "got": 7.94,
+        "full": 12,
+        "detail": "1 条链：因 1/1 · 果 1/1 · 过程 1/1 · 延伸 0/1"
+      },
+      {
+        "key": "link",
+        "label": "衔接",
+        "got": 6.94,
+        "full": 7,
+        "detail": "串联 12/12 对（100%），待核查 0 组（0 对）——自动判的只覆盖 100% 的相邻段，用了 2 种接法"
+      }
+    ],
+    "unmeasured": [
+      {
+        "key": "theme",
+        "label": "暗线",
+        "reason": "暗线声明里没有交集点（没标，不是没有）"
+      },
+      {
+        "key": "joke",
+        "label": "笑料与梗",
+        "reason": "只找到 1 个笑点（少于 2 个）——样本不够，判不了笑料，不是「这篇不好笑」"
+      }
+    ]
+  }
+}
