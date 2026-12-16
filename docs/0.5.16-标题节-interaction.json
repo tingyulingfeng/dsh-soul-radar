@@ -1,0 +1,298 @@
+{
+  "version": "0.5.17",
+  "flow": [
+    "1. lt_ask({ section, phase: \"before\" }) 拿目录。",
+    "2. 一次只问一个问题；core 先问，optional 等用户愿意再问；不确定/跳过就照空。",
+    "3. DSH 先做 dshTasks（标题类型/标签/承诺、正文质量/氛围/焦点）；拿不准只确认一句，不要问用户分类。",
+    "4. 把 answers + titleSignals + synopsisSignals + bodySignals 传回 lt_score。",
+    "5. 看 missing/followUp；只在会改变分档时补问。",
+    "6. 用户纠正：answers 里标 source: \"correction\"，重跑。",
+    "7. 已答/已跳过的不再问；未测不补成 0。"
+  ],
+  "sections": {
+    "title": {
+      "label": "标题与简介",
+      "intro": "标题这一节需要确认 3~5 件事；不想答的可以跳过，工具会标未测。",
+      "questions": [
+        {
+          "id": "title",
+          "phase": "before",
+          "label": "标题",
+          "ask": "这篇文章的标题是什么？没有标题可以跳过。",
+          "kind": "text",
+          "priority": "core",
+          "owner": "user",
+          "when": {
+            "mode": [
+              "read",
+              "create"
+            ]
+          },
+          "mapsTo": "answers.title",
+          "why": "没有标题，标题节不评。",
+          "examples": [
+            "苟成神君，宗门让我入赘吧"
+          ],
+          "missing": "未测"
+        },
+        {
+          "id": "genre",
+          "phase": "before",
+          "label": "文章类型",
+          "ask": "这篇正文实际是什么类型？比如都市官场爽文、修仙、体育竞技·正统热血。",
+          "kind": "enum",
+          "options": [
+            "都市官场爽文",
+            "修仙",
+            "体育竞技·正统热血",
+            "末世+修仙",
+            "其他（请写）",
+            "不确定"
+          ],
+          "allowCustom": true,
+          "priority": "core",
+          "owner": "user",
+          "when": {
+            "mode": [
+              "read",
+              "create"
+            ]
+          },
+          "mapsTo": "answers.genre",
+          "why": "用来对标题承诺的类型；没有它，类型轴只能标未测。",
+          "examples": [
+            "修仙爽文",
+            "正统热血竞技"
+          ],
+          "missing": "未测"
+        },
+        {
+          "id": "synopsis",
+          "phase": "before",
+          "label": "简介",
+          "ask": "有简介/文案吗？有的话贴一下；没有就跳过。",
+          "kind": "text",
+          "priority": "optional",
+          "owner": "user",
+          "when": {
+            "field": "answers.title",
+            "op": "present"
+          },
+          "mapsTo": "answers.synopsis",
+          "why": "简介是“大号标题”，同一套毛病；没有就不评简介。",
+          "examples": [
+            "退婚那天，我当着全城的面把婚书烧了。"
+          ],
+          "missing": "未测"
+        },
+        {
+          "id": "audience",
+          "phase": "before",
+          "label": "目标读者群",
+          "ask": "这个标题主要想吸引哪批读者？",
+          "kind": "enum",
+          "options": [
+            "男频爽文读者",
+            "女频读者",
+            "体育竞技读者",
+            "文学向读者",
+            "不确定"
+          ],
+          "allowCustom": true,
+          "priority": "optional",
+          "recommendedIn": [
+            "create"
+          ],
+          "owner": "user",
+          "when": {
+            "mode": [
+              "read",
+              "create"
+            ]
+          },
+          "mapsTo": "answers.audience",
+          "why": "同一个标题对不同读者群，吸睛/筛选效果不同；不填就只能判标题和正文对不对得上。",
+          "examples": [
+            "男频爽文读者",
+            "体育竞技读者"
+          ],
+          "missing": "未测"
+        },
+        {
+          "id": "authorStage",
+          "phase": "before",
+          "label": "作者阶段",
+          "ask": "作者是新人，还是已经有流量？",
+          "kind": "enum",
+          "options": [
+            "新人",
+            "已有流量/大佬",
+            "不确定"
+          ],
+          "priority": "optional",
+          "recommendedIn": [
+            "create"
+          ],
+          "owner": "user",
+          "when": {
+            "mode": [
+              "read",
+              "create"
+            ]
+          },
+          "mapsTo": "answers.authorStage",
+          "why": "依据里新人优先抢量、大佬可以更多做精准筛选；不填就不套这个解读。",
+          "examples": [
+            "新人",
+            "已有流量/大佬"
+          ],
+          "missing": "未测"
+        }
+      ],
+      "dshTasks": [
+        {
+          "id": "title_type",
+          "label": "标题类型",
+          "instruction": "读标题，判断是正儿八经总结式、不知所谓抒情式、乱七八糟缝合式，还是其他/说不清；拿不准时只问用户一句确认，不要求用户自己分类。",
+          "kind": "enum",
+          "options": [
+            "正儿八经总结式",
+            "不知所谓抒情式",
+            "乱七八糟缝合式",
+            "其他",
+            "说不清"
+          ],
+          "priority": "core",
+          "owner": "dsh",
+          "when": {
+            "field": "answers.title",
+            "op": "present"
+          },
+          "mapsTo": "titleSignals.type",
+          "why": "三种错法是标题侧权重的直接证据。",
+          "missing": "未测"
+        },
+        {
+          "id": "title_tags",
+          "label": "标题标签",
+          "instruction": "列出标题里的类型/热点/情绪标签，比如“苟、宗门、入赘”；不要用正则硬判，按你的阅读标。",
+          "kind": "array",
+          "priority": "core",
+          "owner": "dsh",
+          "when": {
+            "field": "answers.title",
+            "op": "present"
+          },
+          "mapsTo": "titleSignals.tags",
+          "why": "承诺密度、类型/氛围错位都要看标签。",
+          "missing": "未测"
+        },
+        {
+          "id": "title_promise",
+          "label": "标题承诺",
+          "instruction": "按类型/质量/氛围三条，写出标题对读者做出的承诺；能引标题原句就引。",
+          "kind": "object",
+          "priority": "core",
+          "owner": "dsh",
+          "when": {
+            "field": "answers.title",
+            "op": "present"
+          },
+          "mapsTo": "titleSignals.promise",
+          "why": "用来对正文的实际类型/质量/氛围。",
+          "missing": "未测"
+        },
+        {
+          "id": "body_focus",
+          "label": "正文焦点",
+          "instruction": "正文有没有核心、主次是否分明；这是标题节判“承诺密度”的临时读数，等 2.核心/3.详略 写完再校准。",
+          "kind": "text",
+          "priority": "optional",
+          "owner": "dsh",
+          "when": {
+            "mode": [
+              "read",
+              "create"
+            ]
+          },
+          "mapsTo": "bodySignals.focus",
+          "why": "1.3 缝合式的文章侧证据：什么都写但没重点。",
+          "status": "待核",
+          "missing": "未测"
+        },
+        {
+          "id": "body_quality",
+          "label": "正文质量",
+          "instruction": "读正文/分项，给质量档位 高/中/低；拿不准标未测；不要用分数硬切。",
+          "kind": "enum",
+          "options": ["高", "中", "低", "说不清"],
+          "priority": "optional",
+          "owner": "dsh",
+          "when": {
+            "mode": ["read", "create"]
+          },
+          "mapsTo": "bodySignals.qualityLevel",
+          "why": "质量行需要正文实际质量档；档位由你读出来，工具不写死数值。",
+          "missing": "未测"
+        },
+        {
+          "id": "body_atmosphere",
+          "label": "正文氛围",
+          "instruction": "读正文/氛围读数，给整体氛围档位 高/中/低；拿不准标未测；不要用分数硬切。",
+          "kind": "enum",
+          "options": ["高", "中", "低", "说不清"],
+          "priority": "optional",
+          "owner": "dsh",
+          "when": {
+            "mode": ["read", "create"]
+          },
+          "mapsTo": "bodySignals.atmosphereLevel",
+          "why": "氛围行需要正文实际氛围档；档位由你读出来，工具不写死数值。",
+          "missing": "未测"
+        },
+        {
+          "id": "synopsis_checks",
+          "label": "简介检查",
+          "instruction": "有简介时：能标就标简介的类型/标签/承诺；再看四项检查（有没有点核心线索、能不能勾兴趣、有没有指高潮方向、有没有收束联想）。不是所有简介都有四项，有哪项标哪项，没有的标不适用/未测，不要硬凑；没有简介就不做。",
+          "kind": "object",
+          "priority": "optional",
+          "owner": "dsh",
+          "when": {
+            "field": "answers.synopsis",
+            "op": "present"
+          },
+          "mapsTo": "synopsisSignals",
+          "why": "简介是“大号标题”，这四项是它的具体职责；四项是可选证据，不是每篇都齐。",
+          "status": "待核",
+          "missing": "未测"
+        }
+      ],
+      "feedback": [
+        {
+          "id": "title_weight_feedback",
+          "phase": "after",
+          "label": "权重反馈",
+          "ask": "这版标题分档里，有没有你觉得明显不对的一行？",
+          "kind": "text",
+          "priority": "optional",
+          "owner": "user",
+          "mapsTo": "answers.feedback.titleWeights",
+          "why": "用户纠正优先于工具默认。",
+          "missing": "不追问"
+        },
+        {
+          "id": "title_evidence_feedback",
+          "phase": "after",
+          "label": "证据反馈",
+          "ask": "有没有哪条证据你不同意？可以指到具体一行。",
+          "kind": "text",
+          "priority": "optional",
+          "owner": "user",
+          "mapsTo": "answers.feedback.titleEvidence",
+          "why": "证据错了，权重就不该算数。",
+          "missing": "不追问"
+        }
+      ]
+    }
+  }
+}
