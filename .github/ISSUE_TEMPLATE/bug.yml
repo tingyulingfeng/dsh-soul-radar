@@ -1,0 +1,38 @@
+name: 报个错 / 哪里不对
+description: 插件报错、读数明显不对、装不上
+title: "[问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        说人话就行，作者写小说和散文，不是程序员。
+        不用先自己排查，把看到的贴上来就可以。
+  - type: input
+    id: version
+    attributes:
+      label: 插件版本
+      description: 面板上或 npm 页面的版本号（不确定就写「不知道」）
+      placeholder: 0.5.11
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪一块
+      options:
+        - 装不上 / 加载不了
+        - 报告读不懂或明显不对
+        - 某个工具报错（lt_score / lt_schema / lt_rules / lt_demo）
+        - 分数感觉不对
+        - 其他
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你做了什么、看到什么、期望看到什么
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 报错原文（有就贴，没有留空）
+      render: text
